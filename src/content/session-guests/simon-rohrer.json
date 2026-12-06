@@ -1,3 +1,8 @@
 {
-  "name": "Simon Rohrer"
+  "name": "Simon Rohrer",
+  "bio": "Simon Rohrer, Head of Enterprise Architecture and Ways of Working at Saxo Bank has spent his career advocating for modern ways of working, with roles in hands on software engineering, agile coaching with a focus on technical excellence, and senior roles in enterprise architecture and strategy.\n\nHe’s a co-author of Jonathan Smart’s IT Revolution Press book Sooner Safer Happier, and working on a chapter on organising for outcomes for the forthcoming follow-up book.",
+  "role": "Co-author Sooner Safer Happier",
+  "linkedin": "https://www.linkedin.com/in/simonrohrer",
+  "bluesky": "@simon.bvssh.com",
+  "photo": "./_assets/simon-rohrer-photo.webp"
 }
